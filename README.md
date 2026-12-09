@@ -9,9 +9,9 @@ I'm a Computer Science and Business Systems undergraduate with a strong interest
 
 ### 🌱 Currently Exploring
 
-- Java, Python, and Data Structures & Algorithms
-- Backend Engineering & Database Architecture
-- Scalable Web Applications & System Design
+- Java, Python, and Data Structures & Algorithms.
+- Backend Engineering & Database Architecture.
+- Scalable Web Applications & System Design.
 
 ### 🤝 Open to Opportunities
 
