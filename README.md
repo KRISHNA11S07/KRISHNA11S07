@@ -4,7 +4,7 @@ I'm a Computer Science and Business Systems undergraduate with a strong interest
 
 ### 🚀 Currently Building
 
-- **CampusStay** — A student accommodation discovery platform simplifying the student housing experience.
+- **CampusStay** — A student accommodation discovery platform simplifying the student housing experience
 - **MahaSafar** — A modern tourism discovery platform for exploring Maharashtra
 
 ### 🌱 Currently Exploring
